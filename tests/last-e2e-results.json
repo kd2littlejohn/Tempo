@@ -1,0 +1,327 @@
+[
+ {
+  "test": "Tempo 1 made a backup file",
+  "ok": true,
+  "detail": "['tempo-cycle', 'tempo-hard75', 'tempo-plan', 'tempo-settings', 'tempo-day-2026-11-27']"
+ },
+ {
+  "test": "Tempo 1 backup has old-style meals inside plan",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Tempo 2 opens fast (local-first)",
+  "ok": true,
+  "detail": "175 ms"
+ },
+ {
+  "test": "Status says saved on this device",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Imported sample day appears in timeline",
+  "ok": true,
+  "detail": "7:00 am\n60 min\nMorning routine\nRoutine\n10:00 am\n60 min\nStudio session\nNot done\n1:00 pm\n30 min\nLaundry\nNot done\n5:10 pm\n60 min\nRecord vocal take for the demo\nMust\n6:15 pm\n30 min\nSend Black Friday email"
+ },
+ {
+  "test": "Tempo 1 meals moved into the week",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Grocery list came across",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Make a Plan came across",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "75 Hard came across",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Cycle log came across",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Meals are split into a weekly document",
+  "ok": true,
+  "detail": "['__testUser', 'tempo-cycle', 'tempo-hard75', 'tempo-settings', 'tempo-plan', 'tempo-day-2026-11-27', 'tempo-__preimport', 'tempo-__meta', 'tempo-meals-2026-11-23']"
+ },
+ {
+  "test": "Plan no longer holds every week of meals",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Phone Today: no sideways scrolling",
+  "ok": true,
+  "detail": "390 > 390"
+ },
+ {
+  "test": "Phone My day: no sideways scrolling",
+  "ok": true,
+  "detail": "390 > 390"
+ },
+ {
+  "test": "Phone Plan: no sideways scrolling",
+  "ok": true,
+  "detail": "390 > 390"
+ },
+ {
+  "test": "Phone Check-in: no sideways scrolling",
+  "ok": true,
+  "detail": "390 > 390"
+ },
+ {
+  "test": "Phone More: no sideways scrolling",
+  "ok": true,
+  "detail": "390 > 390"
+ },
+ {
+  "test": "Routine shows its real total (65 min)",
+  "ok": true,
+  "detail": "My morning hour\n65 min"
+ },
+ {
+  "test": "Routine has 5 tracks",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Fifth track opens",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Timer runs",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Clear this day asks to confirm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Look-forward item added to the calendar",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Pasted appointments added",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Moved item shows in What changed",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Signed in and synced",
+  "ok": true,
+  "detail": "Synced 5:09 PM \u00b7 shan@example.com"
+ },
+ {
+  "test": "Entries uploaded to Shan\u2019s account",
+  "ok": true,
+  "detail": "['day-2026-11-27', 'day-2026-11-28', 'hard75', 'meals-2026-11-23', 'plan', 'settings']"
+ },
+ {
+  "test": "Cycle log never uploaded",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Guest copies moved into the account space",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Cycle log kept on the device",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Cycle log still shows after sign-in",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Setup link connects the device",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Setup link skips the welcome screen",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Second device shows Shan\u2019s name from the account",
+  "ok": true,
+  "detail": "Good evening, Shan"
+ },
+ {
+  "test": "Second device shows Shan\u2019s goal",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Desktop uses the side rail",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Desktop uses two columns",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Desktop Today: no sideways scrolling",
+  "ok": true,
+  "detail": "1280 > 1280"
+ },
+ {
+  "test": "Desktop My day: no sideways scrolling",
+  "ok": true,
+  "detail": "1280 > 1280"
+ },
+ {
+  "test": "Desktop Plan: no sideways scrolling",
+  "ok": true,
+  "detail": "1280 > 1280"
+ },
+ {
+  "test": "Desktop More: no sideways scrolling",
+  "ok": true,
+  "detail": "1280 > 1280"
+ },
+ {
+  "test": "Edit syncs from computer to phone",
+  "ok": true,
+  "detail": "Edited on the computer"
+ },
+ {
+  "test": "Welcome screen offers Sign in instead",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Offline state is shown",
+  "ok": true,
+  "detail": "Offline. Changes are saved here and will sync (1 waiting)."
+ },
+ {
+  "test": "Offline edit reaches the account after reconnecting",
+  "ok": true,
+  "detail": "['Written offline', '']"
+ },
+ {
+  "test": "Conflict: the newer edit wins on both devices",
+  "ok": true,
+  "detail": "Computer version (newer)"
+ },
+ {
+  "test": "Conflict: the other copy is kept on the server",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Owner can add people",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Tashana does not see Shan\u2019s goal",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Tashana has no People card (not owner)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Shan does not see Tashana\u2019s goal",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Tashana sees no Square section",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Calendar callback page says connected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Google Calendar appointment in the timeline",
+  "ok": true,
+  "detail": "7:00 am\n65 min\nMorning routine\nRoutine\n9:00 am\n30 min\nCoffee with Mia\nNot done\n10:00 am\n60 min\nStudio session\nNot done\n1:00 pm\n30 min\nLaundry\nNot done\n2:30 pm\n90 min\nRehearsal\nNot done\n4:00 pm\n30 min\nDentist\nNot done\n5:10 pm\n30 min\nSend Black Friday email\nMust\n5:45 pm\n15 min\nCall the venue about Sat"
+ },
+ {
+  "test": "Square callback page says connected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Square booking in the timeline (no customer details)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Week view includes Google Calendar",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Signed-out banner appears",
+  "ok": true,
+  "detail": "Signed out on this device. Your entries are safe here.\nSign in\nIt\u2019s check-in time\nCheck in"
+ },
+ {
+  "test": "Status shows signed out",
+  "ok": true,
+  "detail": "\u26a0 Signed out on this device. Sign in again to keep syncing. Your entries are safe here."
+ },
+ {
+  "test": "Entries still on the device after being signed out",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Signing in again resumes syncing",
+  "ok": true,
+  "detail": "Synced 5:10 PM \u00b7 shan@example.com"
+ },
+ {
+  "test": "Sign out & remove clears the account from the device",
+  "ok": true,
+  "detail": "['__testUser', 'tempo-google', 'tempo-nonce', 'tempo-device']"
+ },
+ {
+  "test": "No script errors (phone)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "No script errors (desktop)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "No script errors (tashana)",
+  "ok": true,
+  "detail": ""
+ }
+]

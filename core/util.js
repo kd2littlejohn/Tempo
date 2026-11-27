@@ -1,0 +1,21 @@
+// Small shared helpers. No dependencies.
+export const $ = s => document.querySelector(s);
+export const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const pad = n => String(n).padStart(2, '0');
+export const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+export const addDays = (s, n) => { const d = new Date(s + 'T12:00'); d.setDate(d.getDate() + n); return ymd(d); };
+export const toMin = s => { const m = /^(\d{1,2}):(\d{2})/.exec(s || ''); return m ? (+m[1]) * 60 + (+m[2]) : null; };
+export const fmt = m => { if (m == null) return ''; const h = Math.floor(m / 60) % 24; return ((h + 11) % 12 + 1) + ':' + pad(m % 60) + (h < 12 ? ' am' : ' pm'); };
+export const nice = s => { try { return new Date(s + 'T12:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }); } catch (e) { return s; } };
+export const nowMin = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
+export const today = () => ymd(new Date());
+export const rid = () => { const a = new Uint8Array(6); crypto.getRandomValues(a); return Array.from(a, x => x.toString(36).padStart(2, '0')).join('').slice(0, 9); };
+export const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+export const weekKey = dt => { const d = new Date(dt + 'T12:00'); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return ymd(d); };
+export const clone = o => JSON.parse(JSON.stringify(o));
+export const okPhoto = u => typeof u === 'string' && /^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(u) && u.length < 60000;
+export const b64u = bytes => { let s = ''; const a = new Uint8Array(bytes); for (let i = 0; i < a.length; i++) s += String.fromCharCode(a[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+export const randToken = n => { const a = new Uint8Array(n); crypto.getRandomValues(a); return b64u(a); };
+export const setPath = (o, path, v) => { const ks = path.split('.'); while (ks.length > 1) { const k = ks.shift(); if (o[k] == null) o[k] = /^\d+$/.test(ks[0]) ? [] : {}; o = o[k]; } o[ks[0]] = v; };
+export const tz = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { return ''; } })();
+export const isTyping = () => { const ae = document.activeElement; return !!(ae && ae.matches && ae.matches('input,textarea,select') && ae.type !== 'checkbox' && ae.type !== 'file'); };
